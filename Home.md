@@ -8,7 +8,7 @@ Next, remove the four T10 screws that hold the two case halves together:
 
 ![Four T10 screws hold the case parts together](https://github.com/wpwrak/2c42-pix/blob/master/jpg/case-screws.jpg)
 
-There are two PCBs. At the bottom of the lower of them we have the batteries and a few parts that are probably at this place because of the large vertical clearance afforded by the batteries.
+There are two PCBs. At the bottom of the lower of them we have the batteries, the analog front-ends for the oscilloscope part, and a few components that are probably at this place because of the large vertical clearance afforded by the batteries.
 
 ![Batteries, measurement circuits, and analog front-ends](https://github.com/wpwrak/2c42-pix/blob/master/jpg/bottom-battery.jpg)
 
@@ -16,7 +16,9 @@ Remove the batteries before proceeding. Careful, their polarity is not clearly m
 
 The next step is to remove the two T10 screws holding the lower PCB. When doing so, you will hear loose parts clacking. These are the isolation sleeves of the DMM receptacles.
 
-On the other (top) side of the bottom PCB we find the measurement circuits, from left to right: analog frontends, ADC, FPGA, and a Semic CS7721C all-in-one DMM chip.
+On the other (top) side of the bottom PCB we find the measurement circuits, from left to right: BCN connectors for the oscilloscope, analog frontends, ADC, FPGA, a Semic CS7721C all-in-one DMM chip, and the DMM connectors.
+
+![The measurement circuits](https://github.com/wpwrak/2c42-pix/blob/master/jpg/measurement.jpg)
 
 A detailed view of
 ADC ([Analog Devices AD9288](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9288.pdf))
@@ -26,7 +28,7 @@ plus a number of 74x595:
 
 ![ADC and FPGA](https://github.com/wpwrak/2c42-pix/blob/master/jpg/adc-fpga.jpg)
 
-At the bottom of the upper PCB, we have USB, what looks like power/charger circuit, and the FPC to the lower board:
+At the bottom of the upper PCB, we have USB, what looks like power/charger circuits, and the FPC to the lower board:
 
 ![Bottom side of the upper PCB](https://github.com/wpwrak/2c42-pix/blob/master/jpg/usb-power.jpg)
 
