@@ -2,6 +2,8 @@ To open the case, first peel the rubbery sleeve from the front towards the back 
 
 ![Peeling the rubbery sleeve from the case](https://github.com/wpwrak/2c42-pix/blob/master/jpg/peel.jpg)
 
+Note that all images are available in a higher resolution. You can see it by using "Open image in new tab" (Chromium et al.), or by going directly to the [repository](https://github.com/wpwrak/2c42-pix/tree/master/jpg)
+
 Next, remove the four T10 screws that hold the two case halves together:
 
 ![Four T10 screws hold the case parts together](https://github.com/wpwrak/2c42-pix/blob/master/jpg/case-screws.jpg)
