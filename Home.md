@@ -14,6 +14,12 @@ There are two PCBs. At the bottom of the lower of them we have the batteries, th
 
 Remove the batteries before proceeding. Careful, their polarity is not clearly marked !
 
+The analog front-ends (AFE) in detail:
+![Analog Front-Ends](https://github.com/wpwrak/2c42-pix/blob/master/jpg/afe.jpg)
+
+Zooming in on Channel 1:
+![AFE, CH 1](https://github.com/wpwrak/2c42-pix/blob/master/jpg/afe-zoom.jpg)
+
 The next step is to remove the two T10 screws holding the lower PCB. When doing so, you will hear loose parts clacking. These are the isolation sleeves of the DMM receptacles.
 
 On the other (top) side of the bottom PCB we find the measurement circuits, from left to right: BCN connectors for the oscilloscope, analog frontends, ADC, FPGA, a Semic CS7721C all-in-one DMM chip, and the DMM connectors.
